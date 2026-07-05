@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cafe Cova • Home</title>
+
+    <link rel="icon" type="image/jpg" href="logo.jpg" />
+    <link rel="apple-touch-icon" href="logo.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700;1,900&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header id="navbar">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="logo.jpg" alt="Cafe Cova" class="logo-img" />
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    ☰
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>COVA</h1>
+                <p class="tagline">Sector F, DHA 1</p>
+                <br />
+                <a href="shop.html" class="btn btn-hero">Explore Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED PRODUCTS SLIDER ========== -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Creations</h2>
+                <p class="section-sub">Our signature blends, crafted with passion</p>
+            </div>
+
+            <div class="slider-wrapper">
+                <button class="slider-btn prev" id="prevBtn">‹</button>
+                <div class="slider-container">
+                    <div class="slider-track" id="sliderTrack">
+                        <div class="slide">
+                            <div class="slide-image">
+                                <img src="products/p1.jpg" alt="Product 1" />
+                                <div class="slide-badge">Bestseller</div>
+                            </div>
+                            <div class="slide-content">
+                                <h3>Honey Latte</h3>
+                                <p>Espresso • Steamed Milk • Local Honey</p>
+                                <span class="slide-price">$6.50</span>
+                                <a href="shop.html" class="slide-btn">Order Now</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image">
+                                <img src="products/p2.jpg" alt="Product 2" />
+                                <div class="slide-badge">Premium</div>
+                            </div>
+                            <div class="slide-content">
+                                <h3>Single Origin</h3>
+                                <p>Ethiopia Yirgacheffe • Pour Over</p>
+                                <span class="slide-price">$8.00</span>
+                                <a href="shop.html" class="slide-btn">Order Now</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image">
+                                <img src="products/p3.jpg" alt="Product 3" />
+                                <div class="slide-badge">Fresh</div>
+                            </div>
+                            <div class="slide-content">
+                                <h3>Almond Croissant</h3>
+                                <p>Buttery • Flaky • Orange Zest</p>
+                                <span class="slide-price">$4.50</span>
+                                <a href="shop.html" class="slide-btn">Order Now</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image">
+                                <img src="products/p4.jpg" alt="Product 4" />
+                                <div class="slide-badge">Classic</div>
+                            </div>
+                            <div class="slide-content">
+                                <h3>Cappuccino</h3>
+                                <p>Classic Italian • Rich Foam</p>
+                                <span class="slide-price">$5.50</span>
+                                <a href="shop.html" class="slide-btn">Order Now</a>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="slide-image">
+                                <img src="products/p5.jpg" alt="Product 5" />
+                                <div class="slide-badge">Seasonal</div>
+                            </div>
+                            <div class="slide-content">
+                                <h3>Iced Caramel</h3>
+                                <p>Cold Brew • Caramel Drizzle</p>
+                                <span class="slide-price">$7.00</span>
+                                <a href="shop.html" class="slide-btn">Order Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next" id="nextBtn">›</button>
+            </div>
+
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- ========== PASTRIES & CAKES SECTION (REPLACING REPEATING GLASSES) ========== -->
+    <section class="donuts-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Fresh Bakes &amp; Pastries</h2>
+                <p class="section-sub">Perfect companions to your coffee</p>
+            </div>
+
+            <div class="donuts-grid">
+                <div class="donut-item">
+                    <img src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Glazed Donut" />
+                    <h3>Glazed Donut</h3>
+                    <p>Classic glazed, melt-in-your-mouth</p>
+                    <span class="donut-price">$3.50</span>
+                </div>
+                <div class="donut-item">
+                    <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Chocolate Donut" />
+                    <h3>Chocolate Donut</h3>
+                    <p>Rich chocolate frosting with sprinkles</p>
+                    <span class="donut-price">$4.00</span>
+                </div>
+                <div class="donut-item">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Strawberry Donut" />
+                    <h3>Strawberry Donut</h3>
+                    <p>Fresh strawberry glaze with bits</p>
+                    <span class="donut-price">$4.00</span>
+                </div>
+                <div class="donut-item">
+                    <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Cinnamon Roll" />
+                    <h3>Cinnamon Roll</h3>
+                    <p>Warm, gooey, with cream cheese icing</p>
+                    <span class="donut-price">$5.00</span>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== 3 FEATURED IMAGES ========== -->
+    <section class="featured-grid">
+        <div class="container">
+            <div class="section-header">
+                <h2>Experience Cova</h2>
+                <p class="section-sub">Where every sip tells a story</p>
+            </div>
+
+            <div class="grid-three">
+                <div class="grid-item">
+                    <div class="grid-image">
+                        <img src="products/p1.jpg" alt="Coffee Beans" />
+                        <div class="grid-overlay-icon">☕</div>
+                    </div>
+                    <div class="grid-content">
+                        <h3>Single Origin</h3>
+                        <p>Ethiopian Yirgacheffe with delicate floral notes and a clean, bright finish.</p>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <div class="grid-image">
+                        <img src="products/p2.jpg" alt="Latte Art" />
+                        <div class="grid-overlay-icon">🎨</div>
+                    </div>
+                    <div class="grid-content">
+                        <h3>Artisanal Lattes</h3>
+                        <p>Hand-crafted with precision, each cup is a work of art made just for you.</p>
+                    </div>
+                </div>
+                <div class="grid-item">
+                    <div class="grid-image">
+                        <img src="products/p3.jpg" alt="Pastries" />
+                        <div class="grid-overlay-icon">🥐</div>
+                    </div>
+                    <div class="grid-content">
+                        <h3>Fresh Pastries</h3>
+                        <p>Baked daily with premium ingredients, the perfect companion to your coffee.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== OUR VISION ========== -->
+    <section class="vision">
+        <div class="vision-overlay"></div>
+        <div class="vision-bg-image">
+            <img src="vision.jpg" alt="Our Vision" />
+        </div>
+        <div class="container vision-content">
+            <h2>Our Vision</h2>
+            <p class="vision-text">
+                At Cova, we believe that every cup tells a story. We're on a mission to bring people together through the art of specialty coffee — one carefully crafted brew at a time.
+            </p>
+            <div class="vision-stats">
+                <div class="stat">
+                    <span class="stat-number">1,183+</span>
+                    <span class="stat-label">Happy Followers</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24+</span>
+                    <span class="stat-label">Signature Brews</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Love &amp; Care</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.jpg" alt="Cafe Cova" />
+                    </div>
+                    <p>Sector F, DHA 1</p>
+                    <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">
+                        Serving warmth, one cup at a time.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><a href="tel:+923001234567"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/phone.svg" alt="Phone" class="footer-icon" /> +92 300 1234567</a></p>
+                    <p><a href="mailto:hello@cafecova.com"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/gmail.svg" alt="Email" class="footer-icon" /> hello@cafecova.com</a></p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/cafecova_/" target="_blank">
+                            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" class="footer-icon" /> Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Cafe Cova. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
